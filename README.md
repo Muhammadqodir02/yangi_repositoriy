@@ -1,6 +1,6 @@
-# Salomlashuv dasturi
+# Ikki son yig‘indisi
 
-Foydalanuvchining ismini so‘rab, u bilan salomlashadigan sodda Python dasturi.
+Kiritilgan ikki butun sonning yig‘indisini hisoblaydigan sodda Python dasturi.
 
 ## Talablar
 
@@ -8,13 +8,14 @@ Foydalanuvchining ismini so‘rab, u bilan salomlashadigan sodda Python dasturi.
 
 ## Ishga tushirish
 
-    python salom.py
+    python yigindi.py
 
 ## Foydalanish misoli
 
-    Ismingizni kiriting: Ali
-    Salom, Ali
+    Birinchi son: 5
+    Ikkinchi son: 7
+    Yig‘indi: 12
 
 ## Muallif
 
-Ism Familiya, guruh raqami
+Muhammadqodir Muhammadaliyev, Dasturiy injiniring
