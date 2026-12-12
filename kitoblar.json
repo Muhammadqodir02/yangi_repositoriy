@@ -1,0 +1,8 @@
+[
+  {"nomi": "O'tkan kunlar", "muallif": "Abdulla Qodiriy", "narx": 40000, "eskiNarx": 45000, "janr": "Tarixiy roman", "bor": true, "rasm": "otkan-kunlar"},
+  {"nomi": "Mehrobdan chayon", "muallif": "Abdulla Qodiriy", "narx": 42000, "janr": "Tarixiy roman", "bor": true, "rasm": "mehrobdan-chayon"},
+  {"nomi": "Kecha va kunduz", "muallif": "Cho'lpon", "narx": 38000, "yangi": true, "janr": "Roman", "bor": true, "rasm": "kecha-va-kunduz"},
+  {"nomi": "Sarob", "muallif": "Abdulla Qahhor", "narx": 40000, "janr": "Roman", "bor": false, "rasm": "sarob"},
+  {"nomi": "Navoiy", "muallif": "Oybek", "narx": 52000, "janr": "Tarixiy roman", "bor": true, "rasm": "navoiy"},
+  {"nomi": "Yulduzli tunlar", "muallif": "Pirimqul Qodirov", "narx": 48000, "yangi": true, "janr": "Tarixiy roman", "bor": true, "rasm": "yulduzli-tunlar"}
+]
